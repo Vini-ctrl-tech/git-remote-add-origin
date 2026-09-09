@@ -1,2 +1,1 @@
-# git-remote-add-origin
-Este repositório trata-se da linkagem entre git e github.
+Aqui está um mini projeto simples e objetivo em HTML e CSS para você praticar a linkagem do Git e do GitHub, estruturando o seu portfólio ou repositório de códigos.
